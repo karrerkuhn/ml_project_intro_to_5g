@@ -1,7 +1,7 @@
 # ml_project_intro_to_5g
 # Channel State Information (CSI) Prediction in 5G Wireless Systems using Machine Learning
 
-## 📘 Abstract
+##  Abstract
 In 5G and beyond wireless networks, **Channel State Information (CSI)** plays a vital role in ensuring optimal communication performance. It characterizes how signals propagate from the transmitter to the receiver, influenced by multipath fading, mobility, and environmental noise.  
 Accurate CSI prediction allows for **adaptive modulation**, **beamforming**, and **resource allocation**, directly improving throughput and energy efficiency.
 
@@ -9,12 +9,12 @@ This project explores the potential of **Machine Learning (ML)** techniques—sp
 
 ---
 
-## 🎯 Objective
+## Objective
 To **evaluate and improve the robustness of Channel State Information (CSI) prediction** in **5G wireless communication systems** by applying **Machine Learning techniques**, namely **Support Vector Machines (SVM)** and **Convolutional Neural Networks (CNN)**, and comparing their performance under **realistic channel variations and noise conditions**.
 
 ---
 
-## 📚 Background and Motivation
+## Background and Motivation
 In 5G networks, communication channels are highly dynamic due to user mobility, multipath propagation, and Doppler effects.  
 Traditional analytical methods (e.g., Kalman filtering or autoregressive models) have limitations in adapting to complex, nonlinear, and time-varying environments.
 
@@ -26,7 +26,7 @@ This project bridges these two paradigms, comparing the classical SVM and modern
 
 ---
 
-## 🧩 Methodology
+## Methodology
 
 ### 1. **Dataset Creation**
 To simulate CSI values for multiple subcarriers in an OFDM-based system:
