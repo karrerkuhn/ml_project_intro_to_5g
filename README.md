@@ -43,3 +43,14 @@ def generate_csi_samples(num_samples=3000, num_subcarriers=64):
     X = np.stack([csi.real, csi.imag], axis=1)
     y = np.stack([next_csi.real, next_csi.imag], axis=1)
     return X, y
+
+---
+
+
+1. Create an `images/` folder in your GitHub repo.  
+2. Upload both:
+   - `Output 1.png`
+   - `Output 2.png`  
+3. Copy-paste the entire Markdown above into your **README.md** file on GitHub.  
+
+
